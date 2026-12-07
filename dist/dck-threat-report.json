@@ -1,15 +1,15 @@
 {
   "counts": {
     "excluded_due_to_protection": 0,
-    "final_ipv4_networks": 13694,
-    "final_ipv6_networks": 66,
+    "final_ipv4_networks": 13818,
+    "final_ipv6_networks": 109,
     "protected_networks": 196,
-    "raw_unique_networks": 25896
+    "raw_unique_networks": 26071
   },
-  "generated_at": "2026-12-07T08:27:20Z",
+  "generated_at": "2026-12-07T22:58:07Z",
   "outputs": {
-    "dck-hard-deny-v4.txt": "041e4a0fbbc7fe6c179a069ba4b68ad172e8eff33d2df042bb30ed8b4eceb3ee",
-    "dck-hard-deny-v6.txt": "3d7a25780928c3894fe8c4324f29423ae527cb810acf54d7e7a0c92eaf8811a6"
+    "dck-hard-deny-v4.txt": "4a2754232248a38e49572ba42abb451e2a41244b5c01f237df5815c16c3fbac8",
+    "dck-hard-deny-v6.txt": "1f0b4a3583178475fbfe2787d85117099118cbdd201ac59fc2fefe90ac03c360"
   },
   "policy": {
     "google_excluded": true,
@@ -21,18 +21,18 @@
   "schema_version": 1,
   "sources": {
     "blocklist_de_apache": {
-      "count": 9392,
-      "sha256": "03c850e5c2466e9aff08c6a7e5d0f766b736d7d14e6b1f9292f4525bd5c74191",
+      "count": 9543,
+      "sha256": "bd46c3cb780753924eefef4497bf6b64000eb0679690d219b0e7a2b7e217813d",
       "url": "https://lists.blocklist.de/lists/apache.txt"
     },
     "blocklist_de_bruteforce": {
-      "count": 779,
-      "sha256": "7cb91ac170f5d449fc7063223bdfad8f5b1d63ccf924e1c6fd1f81cc0856d930",
+      "count": 878,
+      "sha256": "6425eec9996ed2a9e2e284590d0e1a790ec84e2b800b1aca4f7e459c3de4c3e9",
       "url": "https://lists.blocklist.de/lists/bruteforcelogin.txt"
     },
     "blocklist_de_strongips": {
-      "count": 281,
-      "sha256": "7e01b205d217481e7a5f45981262ffbc436adcd49bdf5e3f63e18124bd6f6f93",
+      "count": 283,
+      "sha256": "3524ff56539587ee4c49ffe651b1153039204490f91767b091f433336d01e677",
       "url": "https://lists.blocklist.de/lists/strongips.txt"
     },
     "ipsum_level3": {
