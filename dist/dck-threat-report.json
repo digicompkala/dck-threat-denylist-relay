@@ -1,15 +1,15 @@
 {
   "counts": {
     "excluded_due_to_protection": 0,
-    "final_ipv4_networks": 18878,
+    "final_ipv4_networks": 18504,
     "final_ipv6_networks": 308,
     "protected_networks": 196,
-    "raw_unique_networks": 31697
+    "raw_unique_networks": 31393
   },
-  "generated_at": "2026-12-20T22:30:55Z",
+  "generated_at": "2026-12-21T02:16:18Z",
   "outputs": {
-    "dck-hard-deny-v4.txt": "77ea622d322c89ff47c891aafef30e0fc85c5443dc290408b62ec7bd549e8df2",
-    "dck-hard-deny-v6.txt": "25c0ac85b9784b19937be278e29e01cc0db5540e7835cdd787ffd52b5d01b85d"
+    "dck-hard-deny-v4.txt": "e2a313f5c47301f07b191d906da14efa970bfc1e79b8b0bf41394c19b0cbbd06",
+    "dck-hard-deny-v6.txt": "59b80dd37b679e542a1a44f206d684bc5949c661f953c16705dcb0e3ffca0d00"
   },
   "policy": {
     "google_excluded": true,
@@ -21,23 +21,23 @@
   "schema_version": 1,
   "sources": {
     "blocklist_de_apache": {
-      "count": 12298,
-      "sha256": "37c7bb6cd6666214ae560129414b652df120c5634b9f3123383d431552b7d87a",
+      "count": 12231,
+      "sha256": "a48e386bcc9169c0bfb8ea43b7788923c17218d5870465c126e0e6127faba18f",
       "url": "https://lists.blocklist.de/lists/apache.txt"
     },
     "blocklist_de_bruteforce": {
-      "count": 948,
-      "sha256": "8d541868d13dbc645b1f415dcd0c93111373653b36ee9c26a58f2c7d4bf5922c",
+      "count": 1001,
+      "sha256": "e9a86ab067e248e52a8417d7c8593b25fe76324968607068ec9fdc538153e7e5",
       "url": "https://lists.blocklist.de/lists/bruteforcelogin.txt"
     },
     "blocklist_de_strongips": {
-      "count": 274,
-      "sha256": "5da49b5ab8063ae78f74522a8585aa8d0a8d42dd1148c655fc62ef46ace3adf5",
+      "count": 275,
+      "sha256": "c6b21282a75992d01bc54817307d40a9780cae96607e77347d834fd381139e81",
       "url": "https://lists.blocklist.de/lists/strongips.txt"
     },
     "ipsum_level3": {
-      "count": 19477,
-      "sha256": "fa7f6ef607de526efa2654ae0af0ff469cfd047ada7c060ebeb0441647d6b7c2",
+      "count": 19439,
+      "sha256": "cfa46c4de2d8c8fdb359f4e18a7992712251c58851ee7f3ac3b37c5ac21b7a25",
       "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt"
     }
   }
